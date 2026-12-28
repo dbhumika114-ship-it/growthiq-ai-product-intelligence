@@ -1,0 +1,92 @@
+version: 2
+
+models:
+
+  - name: mart_revenue_performance
+    description: Daily revenue and customer performance
+
+    columns:
+      - name: date
+        data_tests: [not_null, unique]
+
+      - name: total_events
+        data_tests: [not_null]
+
+      - name: purchase_events
+        data_tests: [not_null]
+
+      - name: revenue_usd
+        data_tests: [not_null]
+
+  - name: mart_conversion_funnel
+    description: Sequential customer session funnel
+
+    columns:
+      - name: stage_order
+        data_tests: [not_null, unique]
+
+      - name: funnel_stage
+        data_tests: [not_null]
+
+      - name: session_count
+        data_tests: [not_null]
+
+  - name: mart_customer_retention
+    description: Monthly customer cohort retention
+
+    columns:
+      - name: cohort_month
+        data_tests: [not_null]
+
+      - name: month_number
+        data_tests: [not_null]
+
+      - name: cohort_size
+        data_tests: [not_null]
+
+      - name: active_users
+        data_tests: [not_null]
+
+      - name: retention_rate_pct
+        data_tests: [not_null]
+
+  - name: mart_device_performance
+    description: Customer behaviour by device category
+
+    columns:
+      - name: device_category
+        data_tests: [not_null, unique]
+
+  - name: mart_geographic_performance
+    description: Customer performance by country
+
+    columns:
+      - name: country
+        data_tests: [not_null, unique]
+
+  - name: mart_product_data_quality
+    description: Product tracking completeness
+
+    columns:
+      - name: event_name
+        data_tests: [not_null, unique]
+
+      - name: total_events
+        data_tests: [not_null]
+
+  - name: mart_product_performance
+    description: Product sales and performance metrics
+
+    columns:
+      - name: product_id
+        data_tests: [not_null, unique]
+
+  - name: mart_traffic_acquisition
+    description: Marketing acquisition performance
+
+    columns:
+      - name: acquisition_source
+        data_tests: [not_null]
+
+      - name: acquisition_medium
+        data_tests: [not_null]

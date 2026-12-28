@@ -1,0 +1,45 @@
+
+version: 2
+
+sources:
+  - name: growthiq_raw
+    database: growthiq
+    schema: staging
+    description: >
+      GA4 e-commerce analytical datasets extracted
+      from BigQuery and loaded into PostgreSQL
+      using the GrowthIQ Python ETL pipeline.
+
+    tables:
+      - name: dataset_profile
+        description: Overall dataset statistics.
+
+      - name: event_frequency
+        description: Event-level frequency metrics.
+
+      - name: conversion_funnel
+        description: Conversion funnel metrics.
+
+      - name: session_funnel_analysis
+        description: Session-level conversion funnel.
+
+      - name: cohort_retention_analysis
+        description: Monthly customer cohort retention.
+
+      - name: daily_revenue_analysis
+        description: Daily revenue and purchase metrics.
+
+      - name: traffic_acquisition_analysis
+        description: Marketing acquisition performance.
+
+      - name: device_performance
+        description: Device-level performance metrics.
+
+      - name: geographic_performance
+        description: Performance across 10 included countries.
+
+      - name: product_performance_analysis
+        description: Sales metrics for 20 product records.
+
+      - name: product_data_quality_check
+        description: Product tracking and identifier coverage.
