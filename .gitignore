@@ -18,3 +18,6 @@ credentials.json
 # Dataset files
 data/raw/
 data/processed/
+
+# Generated logs
+logs/
