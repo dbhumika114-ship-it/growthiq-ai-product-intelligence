@@ -1,4 +1,7 @@
 # GrowthIQ — AI-Powered Product Intelligence
+## Live Demo
+
+[Launch GrowthIQ – Interactive Dashboard](https://growthiq-ai-appuct-intelligence-xzae38wswhrtuwig5fsand.streamlit.app/)
 
 An end-to-end product analytics portfolio project that combines an analytical data pipeline, customer behaviour analysis, experimentation, revenue forecasting and an AI-powered decision-support assistant.
 
