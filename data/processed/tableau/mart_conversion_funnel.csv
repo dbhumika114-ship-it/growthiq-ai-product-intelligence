@@ -1,0 +1,6 @@
+stage_order,funnel_stage,session_count,overall_conversion_rate,stage_conversion_rate,dropped_sessions,drop_off_rate
+1,Total Sessions,360129,100.00,,,
+2,Product Views,77020,21.39,21.39,283109,78.61
+3,Add to Cart,14380,3.99,18.67,62640,81.33
+4,Checkout,5187,1.44,36.07,9193,63.93
+5,Purchase,2778,0.77,53.56,2409,46.44

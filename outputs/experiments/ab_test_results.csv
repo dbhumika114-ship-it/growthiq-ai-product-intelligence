@@ -1,0 +1,2 @@
+experiment,data_type,control_users,control_conversions,treatment_users,treatment_conversions,control_conversion_rate_pct,treatment_conversion_rate_pct,absolute_uplift_pp,relative_uplift_pct,z_score,p_value,ci_lower_pp,ci_upper_pp,statistically_significant
+Add to Cart CTA Optimisation,simulated,10000,1867,10000,2050,18.67,20.5,1.83,9.8018,3.2607,0.001112,0.7303,2.9297,True

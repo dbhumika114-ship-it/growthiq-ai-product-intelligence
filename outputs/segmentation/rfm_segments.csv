@@ -1,0 +1,7 @@
+customer_segment,customers,customer_share_pct,average_recency_days,average_purchase_events,revenue_usd,revenue_share_pct
+At-Risk Valuable Customers,58,38.16,61.64,1.71,8599.0,69.44
+Dormant One-Time Customers,62,40.79,60.55,1,1754.0,14.16
+Recent High Spenders,5,3.29,17.4,1,1055.0,8.52
+Recent One-Time Customers,23,15.13,13.87,1,704.0,5.68
+Champions,3,1.97,18,2.67,272.0,2.2
+Loyal Customers,1,0.66,4,12,0.0,0.0

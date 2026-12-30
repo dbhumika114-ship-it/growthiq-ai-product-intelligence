@@ -1,0 +1,4 @@
+event_name,total_events,events_with_items,events_without_items,events_with_valid_product_id,events_without_valid_product_id,item_coverage_pct,missing_item_pct,valid_product_id_pct,tracking_quality_status
+view_item,386068,241876,144192,241876,144192,62.65,37.35,62.65,Poor
+add_to_cart,58543,58543,0,58543,0,100.00,0.00,100.00,Good
+purchase,5692,5690,2,5242,450,99.96,0.04,92.09,Needs Improvement

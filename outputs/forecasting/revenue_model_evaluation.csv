@@ -1,0 +1,6 @@
+model,dataset,mae,rmse,wape_pct
+moving_average_7d,validation,516.93,708.18,31.95
+seasonal_naive,validation,630.36,732.26,38.96
+linear_trend_weekday,validation,2667.12,2950.01,164.83
+moving_average_7d,test,1808.0,2140.12,78.75
+seasonal_naive,test_baseline,1808.0,2168.35,78.75

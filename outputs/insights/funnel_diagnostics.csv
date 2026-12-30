@@ -1,0 +1,14 @@
+dimension,segment,eligible_sessions,converted_sessions,dropped_sessions,conversion_rate_pct,drop_off_rate_pct,conversion_gap_pp,drop_off_share_pct,minimum_volume_met
+Acquisition,google / organic,972,155,817,15.95,84.05,-1.82,31.85,True
+Acquisition,(direct) / (none),685,124,561,18.1,81.9,0.34,21.87,True
+Acquisition,<Other> / <Other>,424,82,342,19.34,80.66,1.58,13.33,True
+Acquisition,<Other> / referral,313,50,263,15.97,84.03,-1.79,10.25,True
+Acquisition,shop.googlemerchandisestore.com / referral,254,46,208,18.11,81.89,0.35,8.11,True
+Acquisition,(data deleted) / (data deleted),235,57,178,24.26,75.74,6.49,6.94,True
+Acquisition,google / cpc,139,24,115,17.27,82.73,-0.5,4.48,True
+Acquisition,<Other> / organic,90,14,76,15.56,84.44,-2.21,2.96,False
+Acquisition,<Other> / (data deleted),7,2,5,28.57,71.43,10.81,0.19,False
+Device,desktop,1823,297,1526,16.29,83.71,-1.47,59.49,True
+Device,mobile,1235,249,986,20.16,79.84,2.4,38.44,True
+Device,tablet,61,8,53,13.11,86.89,-4.65,2.07,False
+Overall,All Sessions,3119,554,2565,17.76,82.24,0.0,100.0,True

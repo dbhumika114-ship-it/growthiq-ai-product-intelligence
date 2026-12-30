@@ -1,0 +1,21 @@
+product_id,product_name,product_category,product_views,cart_additions,purchasing_users,units_sold,revenue_usd,data_quality_flag,average_selling_price,revenue_per_purchasing_user,units_per_purchasing_user,revenue_contribution_pct,units_contribution_pct,revenue_rank,sales_rank,category_revenue_rank,cumulative_revenue_pct,abc_classification
+9195292,Google Canteen Bottle Black,Drinkware,0,52,114,268,5303.00,Zero Views With Purchases,19.79,46.52,2.35,8.07,10.63,1,2,1,8.0684670977558007,A - High Value
+9195140,Google Utility BackPack,Bags,0,85,38,53,5256.00,Zero Views With Purchases,99.17,138.32,1.39,8.00,2.10,2,18,1,16.0654241156333207,A - High Value
+9195130,Google Zip Hoodie F/C,Apparel,0,0,82,94,4728.00,Zero Views With Purchases,50.30,57.66,1.15,7.19,3.73,3,11,1,23.2590338531761126,A - High Value
+9194259,Google Campus Bike,Accessories,0,32,96,131,4352.00,Zero Views With Purchases,33.22,45.33,1.36,6.62,5.20,4,9,1,29.8805629516926588,A - High Value
+9197759,Google Incognito Techpack V2,Bags,0,5,26,54,4053.00,Zero Views With Purchases,75.06,155.88,2.08,6.17,2.14,5,17,2,36.0471662228984405,A - High Value
+9199130,Super G Unisex Joggers,Shop by Brand,0,0,88,115,3528.00,Zero Views With Purchases,30.68,40.09,1.31,5.37,4.56,6,10,1,41.4149866869532141,A - High Value
+9195841,Google Perk Thermal Tumbler,Lifestyle,0,45,101,197,3308.00,Zero Views With Purchases,16.79,32.75,1.95,5.03,7.82,7,4,1,46.4480791175351845,A - High Value
+9196652,Google Heathered Pom Beanie,New,0,274,171,261,3228.00,Zero Views With Purchases,12.37,18.88,1.53,4.91,10.36,8,3,1,51.3594522632179536,A - High Value
+9195032,Google Camp Mug Ivory,Drinkware,0,167,178,300,3208.00,Zero Views With Purchases,10.69,18.02,1.69,4.88,11.90,9,1,2,56.2403955876759224,A - High Value
+9196765,Google Men's Tech Fleece Grey,Apparel,0,0,30,40,3002.00,Zero Views With Purchases,75.05,100.07,1.33,4.57,1.59,10,19,2,60.8079117535184481,A - High Value
+9184915,Google Crewneck Sweatshirt Navy,Uncategorized Items,0,0,51,60,2728.00,Zero Views With Purchases,45.47,53.49,1.18,4.15,2.38,11,13,1,64.9585393685812096,A - High Value
+9196605,Google Badge Heavyweight Pullover Black,Apparel,0,0,38,56,2713.00,Zero Views With Purchases,48.45,71.39,1.47,4.13,2.22,12,15,3,69.0863446177253709,A - High Value
+9196606,Google Badge Heavyweight Pullover Black,Apparel,0,0,47,55,2666.00,Zero Views With Purchases,48.47,56.72,1.17,4.06,2.18,13,16,4,73.1426397869912514,A - High Value
+9199131,Super G Unisex Joggers,Shop by Brand,0,0,73,85,2643.00,Zero Views With Purchases,31.09,36.21,1.16,4.02,3.37,14,12,2,77.1639406618486116,A - High Value
+9184916,Google Crewneck Sweatshirt Navy,Uncategorized Items,0,0,52,57,2618.00,Zero Views With Purchases,45.93,50.35,1.10,3.98,2.26,15,14,2,81.1472042601749715,B - Medium Value
+9196717,Google Men's Tech Fleece Vest Charcoal,Apparel,0,0,35,40,2585.00,Zero Views With Purchases,64.63,73.86,1.14,3.93,1.59,16,19,5,85.0802586534804108,B - Medium Value
+9190330,Google Crew Socks,Apparel,0,248,129,187,2508.00,Zero Views With Purchases,13.41,19.44,1.45,3.82,7.42,17,5,6,88.8961582350703690,B - Medium Value
+9195031,Google Thermal Tumbler Navy,Drinkware,0,55,74,158,2449.00,Zero Views With Purchases,15.50,33.09,2.14,3.73,6.27,18,7,3,92.6222898440471662,B - Medium Value
+9199220,Google Land & Sea Cotton Cap,Apparel,0,325,104,167,2425.00,Zero Views With Purchases,14.52,23.32,1.61,3.69,6.63,19,6,7,96.3119056675542031,C - Lower Value
+9196653,Google Speckled Beanie Navy,New,0,192,89,142,2424.00,Zero Views With Purchases,17.07,27.24,1.60,3.69,5.63,20,8,2,100.0000000000000000,C - Lower Value

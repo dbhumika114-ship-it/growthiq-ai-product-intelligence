@@ -1,0 +1,13 @@
+acquisition_source,acquisition_medium,channel_group,total_users,purchasing_users,purchase_events,revenue_usd,source_conversion_rate_pct,user_conversion_rate_pct,non_purchasing_users,revenue_per_user,revenue_per_purchasing_user,revenue_per_purchase_event,revenue_contribution_pct,revenue_rank,traffic_rank,conversion_rank
+google,organic,Organic Search,103487,1229,1454,95775.00,1.19,1.19,102258,0.93,77.93,65.87,26.45,1,1,6
+(direct),(none),Direct,75951,1054,1251,79650.00,1.39,1.39,74897,1.05,75.57,63.67,21.99,2,2,5
+(data deleted),(data deleted),Data Unavailable,17948,680,830,50064.00,3.79,3.79,17268,2.79,73.62,60.32,13.82,3,6,1
+shop.googlemerchandisestore.com,referral,Referral,26065,568,701,46521.00,2.18,2.18,25497,1.78,81.90,66.36,12.85,4,5,3
+<Other>,referral,Referral,32880,468,557,37000.00,1.42,1.42,32412,1.13,79.06,66.43,10.22,5,4,4
+<Other>,<Other>,Other,51037,499,606,35470.00,0.98,0.98,50538,0.69,71.08,58.53,9.79,6,3,8
+google,cpc,Paid Search,15527,152,166,9056.00,0.98,0.98,15375,0.58,59.58,54.55,2.50,7,7,7
+<Other>,organic,Organic Search,10095,97,118,8232.00,0.96,0.96,9998,0.82,84.87,69.76,2.27,8,8,9
+<Other>,(data deleted),Data Unavailable,393,9,9,397.00,2.29,2.29,384,1.01,44.11,44.11,0.11,9,9,2
+(data deleted),referral,Data Unavailable,3,0,0,0.00,0,0.00,3,0.00,,,0.00,10,10,10
+google,<Other>,Other,1,0,0,0.00,0,0.00,1,0.00,,,0.00,10,11,10
+<Other>,cpc,Paid Search,1,0,0,0.00,0,0.00,1,0.00,,,0.00,10,11,10
